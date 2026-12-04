@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farahat Saafan | Generative AI &amp; AI Engineering Portfolio</title>
+    <!-- Google Fonts: Fira Code (Monospace) and Inter (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary">
+            <a href="#hero" class="nav-brand">farahat@ai:~$</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="Farahat_Saafan_CV.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv">CV</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <canvas id="particle-canvas" aria-hidden="true"></canvas>
+            <div class="editor-window hero-window" style="position: relative; z-index: 1; max-width: 900px; width: 100%;">
+                <div class="editor-header">
+                    <span class="mac-btn close"></span>
+                    <span class="mac-btn minimize"></span>
+                    <span class="mac-btn maximize"></span>
+                    <span class="editor-title">guest@farahat:~</span>
+                </div>
+                <div class="hero-body">
+                    <img src="profile.jpg" alt="Farahat Saafan" class="profile-img" width="220" height="220" fetchpriority="high">
+                    <div class="hero-text-container">
+                        <div id="terminal-text">
+                            <span class="cursor" id="cursor"></span>
+                        </div>
+                        <div class="hero-details">
+                            <h1>Junior CS &amp; AI Student @ NMU | Generative AI, LLMs &amp; RAG</h1>
+                            <p>Specializing in Generative AI, RAG Architectures, and n8n Workflow Automation — Open to Summer Internships.</p>
+                            <div class="hero-actions">
+                                <a href="#projects" class="hero-btn hero-btn-primary">View Projects</a>
+                                <a href="Farahat_Saafan_CV.pdf" download class="hero-btn hero-btn-accent"><i class="fas fa-file-arrow-down" aria-hidden="true"></i> Download CV</a>
+                                <a href="https://github.com/farahatsaafan" target="_blank" rel="noopener noreferrer" class="hero-btn"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                                <a href="https://www.linkedin.com/in/farahat-saafan-239229269/" target="_blank" rel="noopener noreferrer" class="hero-btn"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="editor-window reveal">
+                <div class="editor-header">
+                    <span class="mac-btn close"></span>
+                    <span class="mac-btn minimize"></span>
+                    <span class="mac-btn maximize"></span>
+                    <span class="editor-title">skills.js</span>
+                </div>
+                <div class="editor-content">
+                    <div class="code-line reveal"><span class="code-num">1</span><span class="keyword">const</span> <span class="variable">skills</span> <span class="operator">=</span> <span class="bracket">{</span></div>
+                    <div class="code-line reveal"><span class="code-num">2</span>&nbsp;&nbsp;<span class="property">Languages</span><span class="operator">:</span> <span class="bracket">[</span><span class="string">'Python'</span><span class="operator">,</span> <span class="string">'SQL'</span><span class="operator">,</span> <span class="string">'C++'</span><span class="operator">,</span> <span class="string">'C#'</span><span class="bracket">]</span><span class="operator">,</span></div>
+                    <div class="code-line reveal"><span class="code-num">3</span>&nbsp;&nbsp;<span class="property">GenAI_RAG</span><span class="operator">:</span> <span class="bracket">[</span></div>
+                    <div class="code-line reveal"><span class="code-num">4</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="string">'FastAPI'</span><span class="operator">,</span> <span class="string">'LangChain'</span><span class="operator">,</span> <span class="string">'ChromaDB'</span><span class="operator">,</span> <span class="string">'FAISS'</span><span class="operator">,</span></div>
+                    <div class="code-line reveal"><span class="code-num">5</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="string">'Hugging Face'</span><span class="operator">,</span> <span class="string">'Gemini API'</span><span class="operator">,</span> <span class="string">'OpenRouter'</span></div>
+                    <div class="code-line reveal"><span class="code-num">6</span>&nbsp;&nbsp;<span class="bracket">]</span><span class="operator">,</span></div>
+                    <div class="code-line reveal"><span class="code-num">7</span>&nbsp;&nbsp;<span class="property">Automation_Data</span><span class="operator">:</span> <span class="bracket">[</span></div>
+                    <div class="code-line reveal"><span class="code-num">8</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="string">'n8n'</span><span class="operator">,</span> <span class="string">'SQL Server'</span><span class="operator">,</span> <span class="string">'T-SQL'</span><span class="operator">,</span> <span class="string">'Scikit-learn'</span><span class="operator">,</span> <span class="string">'Pandas'</span><span class="operator">,</span> <span class="string">'NumPy'</span></div>
+                    <div class="code-line reveal"><span class="code-num">9</span>&nbsp;&nbsp;<span class="bracket">]</span><span class="operator">,</span></div>
+                    <div class="code-line reveal"><span class="code-num">10</span>&nbsp;&nbsp;<span class="property">Tools</span><span class="operator">:</span> <span class="bracket">[</span><span class="string">'Git'</span><span class="operator">,</span> <span class="string">'GitHub'</span><span class="operator">,</span> <span class="string">'VS Code'</span><span class="operator">,</span> <span class="string">'Google Colab'</span><span class="bracket">]</span></div>
+                    <div class="code-line reveal"><span class="code-num">11</span><span class="bracket">}</span><span class="operator">;</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="reveal">
+            <h2 class="section-title">Projects Portfolio</h2>
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <span class="project-role">RAG &amp; AI Backend Engineer</span>
+                    <h3 class="project-title">Sakina AI Assistant</h3>
+                    <p class="project-desc">Egyptian Arabic mental wellness AI companion powered by FastAPI, LangChain, ChromaDB, Hugging Face multilingual embeddings, and OpenRouter/Gemini LLMs with grounded source citations.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">FastAPI</span>
+                        <span class="project-tag">LangChain</span>
+                        <span class="project-tag">ChromaDB</span>
+                        <span class="project-tag">RAG</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/farahatsaafan/Sakina-AI" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                        <a href="https://drive.google.com/drive/folders/1ehV2zKH38_5BdXAjiDMmzIDPHK5Li08M" target="_blank" rel="noopener noreferrer" class="project-link project-link-accent"><i class="fas fa-play-circle" aria-hidden="true"></i> Demo Video</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <span class="project-role">Data Warehouse &amp; Explainable AI</span>
+                    <h3 class="project-title">AV-Ready-Saudi</h3>
+                    <p class="project-desc">End-to-end SQL Server Medallion Data Warehouse (Bronze/Silver/Gold) &amp; Data Mining pipeline evaluating Saudi regional autonomous vehicle readiness using NOAA, GASTAT, NHTSA &amp; CA DMV data with SHAP explainability.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">SQL Server</span>
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Scikit-learn</span>
+                        <span class="project-tag">SHAP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/farahatsaafan/AV-Ready-Saudi" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <span class="project-role">E-Commerce &amp; AI Automation</span>
+                    <h3 class="project-title">Dokana Supermarket (AI + n8n)</h3>
+                    <p class="project-desc">Interactive e-commerce storefront integrated with an embedded AI customer chatbot and end-to-end n8n automation for Google Sheets live inventory sync and instant Telegram order alerts.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">n8n</span>
+                        <span class="project-tag">AI Chatbot</span>
+                        <span class="project-tag">Google Sheets</span>
+                        <span class="project-tag">Telegram</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/farahatsaafan/dokana-supermarket" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                        <a href="https://farahatsaafan.github.io/dokana-supermarket/" target="_blank" rel="noopener noreferrer" class="project-link project-link-accent"><i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <span class="project-role">Machine Learning Pipeline</span>
+                    <h3 class="project-title">Fuel Consumption Prediction</h3>
+                    <p class="project-desc">Engineered a complete ML regression pipeline covering EDA, IQR outlier removal, StandardScaler, and Polynomial Features, boosting model R² from 79.42% to 85.81% (+6.39%).</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">Scikit-learn</span>
+                        <span class="project-tag">Pandas</span>
+                        <span class="project-tag">NumPy</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/farahatsaafan/Fuel-Consumption-Prediction" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <span class="project-role">Database Engineering</span>
+                    <h3 class="project-title">Bank Management System</h3>
+                    <p class="project-desc">Architected a fully normalized 7-table relational banking database in SQL Server (T-SQL) with ERD constraints, DDL/DML scripts, and analytical queries.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">SQL Server</span>
+                        <span class="project-tag">T-SQL</span>
+                        <span class="project-tag">ERD</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/farahatsaafan/Bank-Management-System" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <span class="project-role">Database &amp; Storage Contributor</span>
+                    <h3 class="project-title">Task Management App</h3>
+                    <p class="project-desc">Co-developed a C# Windows Forms desktop app (Guna UI2) featuring 6 smart task views and a dedicated Database &amp; Storage layer.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">C#</span>
+                        <span class="project-tag">.NET</span>
+                        <span class="project-tag">Windows Forms</span>
+                        <span class="project-tag">OOP</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/farahatsaafan/To-Do-List-App" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact" class="reveal">
+            <h2 id="contact-heading" class="section-title">Contact</h2>
+            <div class="contact-container">
+                <div class="contact-info reveal">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:farahatsafaan@gmail.com">farahatsafaan@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <span>Mansoura, Egypt</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/farahat-saafan-239229269/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn profile"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                        <a href="https://github.com/farahatsaafan" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub profile"><i class="fab fa-github" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form reveal" action="mailto:farahatsafaan@gmail.com" method="GET" aria-labelledby="contact-heading">
+                    <div class="form-group">
+                        <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+                        <input type="text" id="contact-name" name="name" autocomplete="name" enterkeyhint="next" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+                        <input type="email" id="contact-email" name="email" inputmode="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                        <textarea id="contact-message" name="message" rows="5" enterkeyhint="send" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="reveal">&copy; <span id="year"></span> Farahat Saafan. Built with <span class="accent">Code</span>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
